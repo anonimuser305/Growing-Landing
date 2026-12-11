@@ -5,11 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Учебный проект Growing Landing — портфолио веб-разработчика">
     <title>Growing Landing — портфолио</title>
-    <link rel="stylesheet" href="StyleSheep1.css">
-    <script src="Script1.js" defer></script>
-    <script src="Script2.js" defer></script>
-    <script src="Script3.js" defer></script>
-    <script src="Script4.js" defer></script>
+    <link rel="stylesheet" href="StyleSheet1.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
@@ -20,9 +17,9 @@
             <label class="burger" for="nav-toggle"
                    aria-label="Открыть или закрыть меню"><span></span><span></span><span></span></label>
             <nav class="nav" aria-label="Основная навигация">
-                <a href="about.html">Обо мне</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
+                <a href="C:\Users\NoutSpace\Desktop\Лб №6 Веб сайт\about02.html">Обо мне</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
             </nav>
-            <button class="theme-toggle" type="button" id="theme-toggle"
+            <button class="theme-toggle" type="button" id="theme-toggle" disabled title="Реализуем на лекции №9"
                     aria-label="Переключить тему">
                 ☾
             </button>
@@ -34,9 +31,8 @@
         <section class="hero container" aria-labelledby="hero-title">
             <div class="hero-copy">
                 <div class="eyebrow"><span class="online-dot"></span> Открыт к новым проектам</div>
-                <p class="hero-kicker">Привет! Я <p class="hero-kicker" id="developer-name">начинающий веб-разработчик</p> 👋</p>      <!--name-->
+                <p class="hero-kicker">Привет! Я начинающий веб-разработчик 👋</p>
                 <h1 id="hero-title">Создаю сайты,<br>которые <span class="accent">впечатляют.</span></h1>
-                <p id="developer-position">Профессия</p>
                 <p class="hero-description">
                     Изучаю HTML, CSS и JavaScript. Постепенно превращаю этот лендинг в настоящее
                     интерактивное портфолио.
@@ -92,20 +88,17 @@
                 <div class="about-panel">
                     <div class="panel-icon">✳</div>
                     <h3>Учусь через практику</h3>
-                    <p id="developer-city">Город</p> <!--city-->
-                    <p id="developer-email">Email</p>
-                    <p id="isAvailable">Статус</p>
                     <p>Каждую неделю добавляю новую возможность: от простых переменных до форм, фильтров и анимаций.</p>
-
-                    <div class="pill-row" id="skills-list">
-                    </div>
-                    <aside class="learning-panel">
-                        <p class="learning-caption">ПРОГРЕСС КУРСА</p>
-                        <div class="progress-label"><strong>Growing Landing</strong><span>Старт</span></div>
-                        <div class="progress-track"><span></span></div>
-                        <p>Сейчас сайт готов на HTML и CSS. JavaScript будем добавлять поэтапно.</p>
-                    </aside>
+                    <div class="pill-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <p class="about-next">На лекции №6 создадим отдельную страницу <code>about.html</code>.</p><span class="about-link-placeholder">Подробнее обо мне ↗ <small>появится на лекции №6</small></span>
                 </div>
+                <aside class="learning-panel">
+                    <p class="learning-caption">ПРОГРЕСС КУРСА</p>
+                    <div class="progress-label"><strong>Growing Landing</strong><span>Старт</span></div>
+                    <div class="progress-track"><span></span></div>
+                    <p>Сейчас сайт готов на HTML и CSS. JavaScript будем добавлять поэтапно.</p>
+                </aside>
+            </div>
         </section>
 
         <section class="section section-soft" id="services">
@@ -114,14 +107,28 @@
                     <div>
                         <p class="section-label">02 / Чем занимаюсь</p>
                         <h2>Что я могу <em>создать.</em></h2>
-                    </div>    
+                    </div>
                     <p class="section-intro">
                         Пока карточки статические. Позже будем управлять содержимым с помощью
                         JavaScript.
                     </p>
                 </div>
-                <div class="cards" id="services-list">  <!--Убрать id-вывод:Ошибка-->
-
+                <div class="cards" id="services-list">
+                    <article class="service-card">
+                        <span class="service-icon">◈</span><span class="card-number">01</span>
+                        <h3>Лендинги</h3>
+                        <p>Современные одностраничные сайты с понятной структурой.</p><span class="card-arrow">↗</span>
+                    </article>
+                    <article class="service-card">
+                        <span class="service-icon">▦</span><span class="card-number">02</span>
+                        <h3>Адаптивная вёрстка</h3>
+                        <p>Аккуратные интерфейсы для телефона, планшета и компьютера.</p><span class="card-arrow">↗</span>
+                    </article>
+                    <article class="service-card">
+                        <span class="service-icon">⌘</span><span class="card-number">03</span>
+                        <h3>Интерактивность</h3>
+                        <p>Кнопки, формы и динамические элементы — скоро на JavaScript.</p><span class="card-arrow">↗</span>
+                    </article>
                 </div>
             </div>
         </section>
@@ -140,10 +147,10 @@
             <!-- Лекции №13–14: студенты активируют фильтры и поиск, затем генерируют карточки из массива объектов. -->
             <div class="portfolio-controls" aria-label="Будущие инструменты портфолио">
                 <div class="portfolio-filters" id="project-filters">
-                    <button type="button" class="filter-button is-selected" data-category="all">Все</button>
-                    <button type="button" class="filter-button" data-category="landing">Лендинги</button>
-                    <button type="button" class="filter-button" data-category="app">Приложения</button>
-                    <button type="button" class="filter-button" data-category="portfolio">Портфолио</button>
+                    <button type="button" class="filter-button is-selected" data-category="all" disabled>Все</button>
+                    <button type="button" class="filter-button" data-category="landing" disabled>Лендинги</button>
+                    <button type="button" class="filter-button" data-category="app" disabled>Приложения</button>
+                    <button type="button" class="filter-button" data-category="portfolio" disabled>Портфолио</button>
                 </div>
                 <label class="search-field" for="project-search">
                     <span>Поиск</span><input id="project-search" type="search"
@@ -190,9 +197,9 @@
                     <p class="section-intro">На лекции №7 добавим сюда значения через JavaScript.</p>
                 </div>
                 <div class="stats-grid">
-                    <div class="stat-card"><strong id="projectCount">—</strong><span>Проектов</span></div>
-                    <div class="stat-card"><strong id="monthsLearning">—</strong><span>Месяцев обучения</span></div>
-                    <div class="stat-card"><strong id="skills-count">—</strong><span>Навыков</span></div>
+                    <div class="stat-card"><strong id="stat-projects">—</strong><span>Проектов</span></div>
+                    <div class="stat-card"><strong id="stat-experience">—</strong><span>Месяцев обучения</span></div>
+                    <div class="stat-card"><strong id="stat-skills">—</strong><span>Навыков</span></div>
                 </div>
             </div>
         </section>
@@ -208,7 +215,7 @@
             <div class="faq-list">
                 <div class="faq-item">
                     <h3>
-                        <button class="faq-question" type="button" aria-expanded="true">
+                        <button class="faq-question" type="button" aria-expanded="true" disabled>
                             Как развивается этот сайт?
                             <span>＋</span>
                         </button>
@@ -219,7 +226,7 @@
                 </div>
                 <div class="faq-item">
                     <h3>
-                        <button class="faq-question" type="button" aria-expanded="true">
+                        <button class="faq-question" type="button" aria-expanded="true" disabled>
                             Нужно ли знать JavaScript
                             заранее? <span>＋</span>
                         </button>
@@ -229,7 +236,7 @@
                 </div>
                 <div class="faq-item">
                     <h3>
-                        <button class="faq-question" type="button" aria-expanded="true">
+                        <button class="faq-question" type="button" aria-expanded="true" disabled>
                             Можно ли посмотреть
                             проекты? <span>＋</span>
                         </button>
@@ -266,8 +273,8 @@
                 <div class="review-controls">
                     <span id="review-counter">01 / 03</span>
                     <div>
-                        <button type="button" id="prev-review" aria-label="Предыдущий отзыв">←</button>
-                        <button type="button" id="next-review" aria-label="Следующий отзыв">→</button>
+                        <button type="button" id="prev-review" aria-label="Предыдущий отзыв" disabled>←</button>
+                        <button type="button" id="next-review" aria-label="Следующий отзыв" disabled>→</button>
                     </div>
                 </div>
             </div>
@@ -319,7 +326,7 @@
                                                                                                                                                                                                                                                                                                                                                                                 id="phone-error"
                                                                                                                                                                                                                                                                                                                                                                                 aria-live="polite"></small><label for="contact-message">Сообщение</label><textarea id="contact-message" name="message" rows="4"
                                                                                                                                                                                                                                                                                                                                                                                                                                                                    placeholder="Расскажите о проекте"></textarea><small class="field-error" id="message-error" aria-live="polite"></small>
-                    <button class="button button-primary" type="submit" title="Активируем на лекции №10">
+                    <button class="button button-primary" type="submit" disabled title="Активируем на лекции №10">
                         Отправить
                         сообщение ↗
                     </button>

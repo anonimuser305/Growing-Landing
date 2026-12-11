@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "PajsCALkun4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\NoutSpace\\Desktop\\Лб №6 Веб сайт\\Лб №6 веб\\Лб №6 веб\\Лб №6 веб.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\NoutSpace\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.12\\microsoft.aspnetcore.app.internal.assets.10.0.12.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Произошла ошибка при получении данных уязвимости пакета: Не удалось загрузить индекс службы для источника https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\NoutSpace\\Desktop\\Лб №6 Веб сайт\\Лб №6 веб\\Лб №6 веб\\Лб №6 веб.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\NoutSpace\\Desktop\\Лб №6 Веб сайт\\Лб №6 веб\\Лб №6 веб\\Лб №6 веб.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

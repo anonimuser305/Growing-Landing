@@ -129,6 +129,19 @@ function createServiceCard(service, index) {
     article.appendChild(title);
     article.appendChild(description);
     article.appendChild(arrow);
+    // лб №13
+    // Кнопка заказа услуги
+    const orderButton = document.createElement("button");
+
+    orderButton.type = "button";
+
+    orderButton.classList.add("button", "button-primary", "service-order");
+
+    orderButton.textContent = "Заказать";
+
+    orderButton.dataset.service = service.title;
+
+    article.appendChild(orderButton);
 
     return article;
 }

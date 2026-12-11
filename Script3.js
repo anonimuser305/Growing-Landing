@@ -18,20 +18,6 @@ themeBtn.addEventListener('click', () => {
     document.body.classList.toggle('dark-theme');
 });    
 // Задание 05. Иконка и aria-атрибуты
-function uppdateThemeButton() {
-    const isDark = document.body.classList.contains("dark"); //проверка условия
-    themeBtn.textContent = isDark ? "☀️" : "☾";
-    themeBtn.setAttribute(
-        "aria-label",
-        isDark ? "Переключить на светлую тему"
-            : "Переключить на темную тему"
-    );
-    themeBtn.setAttribute("aria-pressed", String(isDark));
-}
-themeBtn.addEventListener('click', () => {
-    document.body.classList.toggle('dark');
-    uppdateThemeButton();
-});
 
 
 // Задание 06. Исследуем FAQ

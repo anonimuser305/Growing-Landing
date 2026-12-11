@@ -477,30 +477,47 @@ const hasReact = projects.some(project =>
 
 
 //Задание 15. Единое обновление
-    let category = "all";
-    let technology = "all";
-    let sortBy = "default";
+  //  let category = "all";
+   // let technology = "all";
+//let sortBy = "default";
 
-    function updateProjects() {
+// Лб №13
+let category = "all";
+let technology = "all";
+let sortBy = "default";
+let query = "";
 
-        // 1. Фильтрация по категории
-        let result = filterProjects(projects, category);
 
-        // 2. Фильтрация по технологии
-        result = filterByTechnology(result, technology);
 
-        // 3. Сортировка
-        result = sortProjects(result, sortBy);
+function updateProjects() {
 
-        // 4. Вывод карточек
-        renderProjects(result, limit);
+    // 1. Поиск по названию, описанию и технологиям
+    let result = projects;
 
-        // 5. Обновление счётчика
-        updateCounter(result.length);
-
-        // 6. Проверка пустого результата
-        updateEmptyState(result);
+    if (query.trim() !== "") {
+        result = searchProjects(result, query);
     }
+
+    // 2. Фильтрация по категории
+    result = filterProjects(result, category);
+
+    // 3. Фильтрация по технологии
+    result = filterByTechnology(result, technology);
+
+    // 4. Сортировка
+    result = sortProjects(result, sortBy);
+
+    // 5. Вывод карточек
+    renderProjects(result, limit);
+
+    // 6. Обновление счётчика
+    updateCounter(result.length);
+
+    // 7. Проверка пустого результата
+    updateEmptyState(result);
+}
+
+
 
 
     // Обработка нажатий на категории
@@ -552,4 +569,5 @@ const hasReact = projects.some(project =>
     // Проверка исходного массива
     console.log("Исходный массив projects:", projects);
 
-    console.log("Количество проектов:", projects.length);
+console.log("Количество проектов:", projects.length);
+

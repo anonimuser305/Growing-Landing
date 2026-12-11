@@ -1358,4 +1358,116 @@ body.dark-theme .theme-toggle {
     background: #0f172a;
     color: #e2e8f0;
 }
+/*Лб №13 темы*/
+.contact-form select {
+    border: 1px solid #57546e;
+    border-radius: .7rem;
+    padding: 1rem;
+    background: #302e49;
+    color: white;
+    outline: none;
+}
 
+.contact-form .invalid {
+    border-color: #ff7e7e;
+}
+
+.contact-form .valid {
+    border-color: #51cba2;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Лабораторная №13 */
+
+/* Поиск */
+.search-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.search-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+    .search-input-wrapper input {
+        width: 100%;
+    }
+
+#clear-search {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    cursor: pointer;
+    background: #eee9ff;
+    color: #6553aa;
+}
+
+/* Кнопки заказа */
+.service-order {
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+/* Ошибки формы */
+.field-error {
+    display: block;
+    min-height: 18px;
+    color: #c0392b;
+    font-size: .8rem;
+    margin-bottom: 8px;
+}
+
+.contact-form .invalid {
+    border: 1px solid #d93636;
+}
+
+.contact-form .valid {
+    border: 1px solid #279b63;
+}
+
+/* Согласие */
+.agreement-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+    .agreement-label input {
+        width: auto;
+    }
+
+/* Счётчик */
+.character-count {
+    font-size: .85rem;
+    color: var(--muted);
+    margin: 4px 0 12px;
+}
+
+/* Сообщение об отправке */
+#form-feedback {
+    margin-top: 12px;
+    color: #279b63;
+    font-weight: 600;
+}
+
+/* Кнопка очистки поиска */
+#clear-search:hover {
+    opacity: .8;
+}
+
+@media (max-width: 600px) {
+    .search-input-wrapper {
+        width: 100%;
+    }
+
+        .search-input-wrapper input {
+            min-width: 0;
+        }
+}
